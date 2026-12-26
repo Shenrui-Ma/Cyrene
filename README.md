@@ -10,18 +10,7 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    H[Archived turns] --> R[Rule Externalizer]
-    H --> M[Memory Compiler]
-    R -->|Rules| A[Agent]
-    M -->|Summary| A
-    T[Recent turns] --> A
-    A -->|Proposed calls| P[Policy Enforcer]
-    H -. Original excerpts .-> P
-    P -->|Revise| A
-    P -->|Allowed calls| X[Tools]
-```
+![Cyrene preserves rules during compaction, tracks their sources, and checks tool arguments before execution.](assets/framework.png)
 
 | Component | Responsibility |
 | --- | --- |
