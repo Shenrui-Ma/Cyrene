@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyrene"
+version = "0.1.0"
+description = "Rule preservation and tool-call verification for agent context compaction"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+
+[tool.setuptools]
+packages = ["cyrene"]

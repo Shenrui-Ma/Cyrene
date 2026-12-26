@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# Development tools
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+
+# Local data and generated files
+data/
+datasets/
+results/
+runs/
+logs/
+traces/
+checkpoints/
+*.log
+*.jsonl
+*.parquet
+*.safetensors
