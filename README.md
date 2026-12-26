@@ -5,7 +5,7 @@
 **Cyrene** is a training-free agent harness that preserves rules during context compaction and checks tool arguments against the original instructions before execution.
 
 | ARCBench-100K | OpenClaw | Hermes | Pi | Cyrene |
-| :--- | ---: | ---: | ---: | ---: |
+| :--- | :---: | :---: | :---: | :---: |
 | Viol ↓ | 19.6% | 16.7% | 14.7% | **1.0%** |
 
 ## Architecture
@@ -13,7 +13,7 @@
 ![Cyrene preserves rules during compaction, tracks their sources, and checks tool arguments before execution.](assets/framework.png)
 
 | Component | Responsibility |
-| --- | --- |
+| :--- | :---: |
 | Deterministic Rule Externalizer | Copies rules and exceptions into the system prompt. |
 | Provenance-Indexed Memory Compiler | Links facts to their source turns and tracks pending approvals. |
 | Archive-Grounded Policy Enforcer | Checks tool arguments against archived instructions and requests corrections. |
@@ -29,7 +29,7 @@ Run `pip install .` from the repository root.
 Use one `Cyrene` session per conversation. The host agent supplies the `summarize` and `verify` callbacks and decides when to compact.
 
 | Method | Behavior |
-| --- | --- |
+| :--- | :---: |
 | `compact()` | Archives earlier turns, updates rules and memory, and returns recent messages. |
 | `context()` | Assembles the system prompt, original request, working memory, and recent messages. |
 | `enforce()` | Checks non-routine calls after compaction and blocks those that still violate a rule. |
